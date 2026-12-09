@@ -4,231 +4,71 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Islam Osama | Social Links</title>
-    <meta name="description" content="Islam Osama's social and contact links in one place.">
-    <meta property="og:title" content="Islam Osama | Social Links">
-    <meta property="og:description" content="Islam Osama's social and contact links in one place.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://islam-osama2024.github.io/Social-Media/">
-    <meta property="og:image" content="https://islam-osama2024.github.io/Social-Media/og-cover.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Islam Osama social links page">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Islam Osama | Social Links">
-    <meta name="twitter:description" content="Islam Osama's social and contact links in one place.">
-    <meta name="twitter:image" content="https://islam-osama2024.github.io/Social-Media/og-cover.jpg">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0f0f0f">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <meta name="description" content="Islam Osama's social and contact links in one place. Front-End Developer from Egypt building Arabic/English websites and online menus.">
+  <meta property="og:title" content="Islam Osama | Social Links">
+  <meta property="og:description" content="Islam Osama's social and contact links in one place. Front-End Developer from Egypt building Arabic/English websites and online menus.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://islam-osama2024.github.io/Social-Media/">
+  <meta property="og:image" content="https://islam-osama2024.github.io/Social-Media/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islam Osama social links page">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Islam Osama | Social Links">
+  <meta name="twitter:description" content="Islam Osama's social and contact links in one place. Front-End Developer from Egypt building Arabic/English websites and online menus.">
+  <meta name="twitter:image" content="https://islam-osama2024.github.io/Social-Media/og-cover.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0f0f0f">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <script>document.documentElement.classList.add('js');</script>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, #ece9e6, #ffffff);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      color: #333;
-      transition: background 0.5s ease, color 0.5s ease;
-      background-size: 200% 200%;
-      animation: bg-pan 12s ease infinite;
-    }
-    .wrapper { text-align: center; padding: 24px; padding-top: 80px; }
-    .title { font-size: 32px; font-weight: bold; margin-bottom: 10px; }
-    .subtitle { font-size: 16px; opacity: 0.8; margin-bottom: 25px; }
-    .container {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      justify-content: center;
-      background: #fff;
-      padding: 20px 30px;
-      border-radius: 20px;
-      box-shadow: 0 6px 20px rgba(0,0,0,.15);
-      transition: background 0.5s ease, box-shadow 0.5s ease;
-    }
-
-    .card {
-      width: 80px;
-      height: 80px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: #f9f9f9;
-      border-radius: 20px;
-      color: #333;
-      font-size: 32px;
-      transition: transform .35s ease, box-shadow .35s ease, background .35s ease, color .35s ease;
-      box-shadow: 0 6px 14px rgba(0,0,0,.1);
-      border: 2px solid #ddd;
-      text-decoration: none;
-      --brand: rgba(0,0,0,0.25);
-    }
-    .card:hover { transform: translateY(-8px); color: #fff; box-shadow: 0 12px 24px rgba(0,0,0,.25), 0 8px 24px var(--brand); }
-
-    /* أيقونات */
-    .facebook      { --brand: rgba(24,119,242,0.45); }
-    .github        { --brand: rgba(51,51,51,0.45); }
-    .whatsapp      { --brand: rgba(37,211,102,0.45); }
-    .telegram      { --brand: rgba(0,136,204,0.45); }
-    .instagram     { --brand: rgba(214,36,159,0.45); }
-    .linkedin      { --brand: rgba(10,102,194,0.45); }
-    .email         { --brand: rgba(234,67,53,0.45); }
-    .phone         { --brand: rgba(40,167,69,0.45); }
-    .youtube       { --brand: rgba(255,0,0,0.45); }
-
-    .facebook:hover { background: #1877f2; }
-    .github:hover   { background: #333; }
-    .whatsapp:hover { background: #25d366; }
-    .telegram:hover { background: #0088cc; }
-    .instagram:hover{ background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
-    .linkedin:hover { background: #0a66c2; }
-    .email:hover    { background: #ea4335; }
-    .phone:hover    { background: #34af23; }
-    .youtube:hover  { background: #ff0000; }
-
-    /* زرار Dark Mode */
-    .toggle-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      background: #333;
-      color: #fff;
-      border: none;
-      padding: 10px 16px;
-      border-radius: 30px;
-      cursor: pointer;
-      font-size: 14px;
-      transition: background 0.3s ease, color 0.3s ease;
-    }
-
-    /* الوضع الليلي */
-    body.dark {
-      background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
-      color: #eee;
-    }
-    body.dark .container { background: #2a2a2a; box-shadow: 0 6px 20px rgba(255,255,255,.1); }
-    body.dark .card { background: #333; border-color: #555; color: #eee; }
-    body.dark .toggle-btn { background: #eee; color: #111; }
-
-    /* أنيميشن خلفية */
-    @keyframes bg-pan {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-    @media (max-width: 768px) {
-  .social-container {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .social-box {
-    width: 90%;
-    font-size: 14px;
-  }
-
-  h1 {
-    font-size: 22px;
-  }
-
-  p {
-    font-size: 14px;
-  }
-}
-@media (max-width: 768px) {
-  .logo-name {
-    font-size: 18px;
-    left: 10px;
-  }
-}
-.logo-name {
-  animation: slideIn 1s ease forwards;
-  opacity: 0;
-}
-
-@keyframes slideIn {
-  from {
-    transform: translateX(-50px);
-    opacity: 0;
-  }
-  to {
-    transform: translateX(0);
-    opacity: 1;
-  }
-}
-
-.logo-name {
-  position: absolute;
-  top: 15px;
-  left: 20px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 25px;
-  font-weight: 600;
-  color: #333; /* ممكن نغير اللون */
-  z-index: 1000;
-  cursor: default;
-  user-select: none;
-  transition: color 0.3s ease;
-}
-
-body.dark .logo-name {
-  color: #fff; /* لون مختلف في Dark Mode */
-}
-.logo-name:hover {
-  color: #00cc88;
-  text-shadow: 0 0 8px rgba(0, 204, 136, 0.7);
-}
-
-  </style>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
   <div class="logo-name">Islam Osama</div>
   <button class="toggle-btn" id="toggleMode"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg> Dark</button>
   <div class="wrapper">
-    <div class="title">Contact Me</div>
-    <div class="subtitle" style="margin-top:6px">Front-End Developer building Arabic/English websites and online menus.</div>
-    <div class="subtitle">Connect with me through my socials.</div>
-
-    <div class="container" id="cards">
-      <a href="https://web.facebook.com/eslam.osama.3532/" target="_blank" rel="noopener" class="card facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://github.com/islam-osama2024" target="_blank" rel="noopener" class="card github"><i class="fab fa-github"></i></a>
-      <a href="https://wa.me/201021771120" target="_blank" rel="noopener" class="card whatsapp"><i class="fab fa-whatsapp"></i></a>
-      <a href="https://t.me/islam-osama2024" target="_blank" rel="noopener" class="card telegram"><i class="fab fa-telegram"></i></a>
-      <a href="https://www.instagram.com/eslamosama_11/?__pwa=1" target="_blank" rel="noopener" class="card instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://www.linkedin.com/in/eslam-osama-0119242a6/" target="_blank" rel="noopener" class="card linkedin"><i class="fab fa-linkedin-in"></i></a>
-      <a href="mailto:osamaeslam483@gmail.com" class="card email"><i class="fas fa-envelope"></i></a>
-      <a href="tel:+201021771120" class="card phone"><i class="fas fa-phone"></i></a>
-      <a href="https://www.youtube.com/watch?v=9IfbLSU_9YE" target="_blank" rel="noopener" class="card youtube"><i class="fab fa-youtube"></i></a>
+    <div class="avatar" aria-hidden="true">IO</div>
+    <div class="title">Islam Osama</div>
+    <div class="subtitle">Front-End Developer from Egypt — I build fast, responsive Arabic/English websites, online menus and web apps.</div>
+    <div class="chips" aria-label="Skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Firebase</span><span>RTL / Arabic</span>
     </div>
+
+    <h2 class="section-title">Contact Me</h2>
+    <div class="container" id="cards">
+      <a href="https://web.facebook.com/eslam.osama.3532/" target="_blank" rel="noopener" class="card facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+      <a href="https://github.com/islam-osama2024" target="_blank" rel="noopener" class="card github" aria-label="GitHub"><i class="fab fa-github"></i><span>GitHub</span></a>
+      <a href="https://wa.me/201021771120" target="_blank" rel="noopener" class="card whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+      <a href="https://t.me/islam_osama24" target="_blank" rel="noopener" class="card telegram" aria-label="Telegram"><i class="fab fa-telegram"></i><span>Telegram</span></a>
+      <a href="https://www.instagram.com/islam.osama.24/" target="_blank" rel="noopener" class="card instagram" aria-label="Instagram"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+      <a href="https://www.linkedin.com/in/eslam-o-0119242a6/" target="_blank" rel="noopener" class="card linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+      <a href="mailto:osamaeslam483@gmail.com" class="card email" aria-label="Email"><i class="fas fa-envelope"></i><span>Email</span></a>
+      <a href="tel:+201021771120" class="card phone" aria-label="Phone"><i class="fas fa-phone"></i><span>Phone</span></a>
+    </div>
+
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+      <a href="https://islam-osama2024.github.io/Portfolio/" target="_blank" rel="noopener" class="project">
+        <strong>Portfolio</strong>
+        <span>My work, skills and live projects</span>
+      </a>
+      <a href="https://zivo-six.vercel.app/" target="_blank" rel="noopener" class="project">
+        <strong>Zivo</strong>
+        <span>E-commerce store — React + Vite</span>
+      </a>
+      <a href="https://islam-osama2024.github.io/mizan/" target="_blank" rel="noopener" class="project">
+        <strong>Mizan</strong>
+        <span>Salaries &amp; advances app — Arabic/English</span>
+      </a>
+      <a href="https://islam-osama2024.github.io/Hero-Chicken2016/" target="_blank" rel="noopener" class="project">
+        <strong>Hero Chicken</strong>
+        <span>Restaurant menu &amp; WhatsApp orders</span>
+      </a>
+    </div>
+
+    <footer class="footer">© 2026 Islam Osama · Front-End Developer · Menoufia, Egypt</footer>
   </div>
 
-<script>
-  const toggleBtn = document.getElementById("toggleMode");
-
-  // تحميل الوضع من localStorage أول ما يفتح
-  if (localStorage.getItem("theme") === "dark") {
-    document.body.classList.add("dark");
-    toggleBtn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="5"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></g></svg> Light';
-  }
-
-  // تبديل الوضع وحفظه
-  toggleBtn.addEventListener("click", () => {
-    document.body.classList.toggle("dark");
-    if (document.body.classList.contains("dark")) {
-      localStorage.setItem("theme", "dark");
-      toggleBtn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="5"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></g></svg> Light';
-    } else {
-      localStorage.setItem("theme", "light");
-      toggleBtn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg> Dark';
-    }
-  });
-</script>
-
+  <script src="main.js"></script>
 </body>
 </html>

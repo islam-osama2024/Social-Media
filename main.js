@@ -20,3 +20,26 @@ toggleBtn.addEventListener("click", () => {
     toggleBtn.innerHTML = ICON_MOON;
   }
 });
+
+// أزرار نسخ الإيميل ورقم التليفون
+document.querySelectorAll(".copy-btn").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const text = btn.getAttribute("data-copy");
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+    }
+    btn.classList.add("copied");
+    btn.textContent = "تم النسخ ✓";
+    setTimeout(() => {
+      btn.classList.remove("copied");
+      btn.textContent = "نسخ";
+    }, 2000);
+  });
+});

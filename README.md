@@ -1,6 +1,6 @@
 # Social Links
 
-Islam Osama's social and contact links in one place — with a short bio, skills and a few live projects. Built with HTML, CSS and JavaScript, with Font Awesome icons and a dark-mode toggle (saved in localStorage).
+Islam Osama's social and contact links in one place — with a short bio, skills, an "Available for work" badge, copyable email/phone, and a few live projects. Built with HTML, CSS and JavaScript, with Font Awesome icons and a dark-mode toggle (saved in localStorage).
 
 Live: https://islam-osama2024.github.io/Social-Media/
 
